@@ -1,0 +1,5 @@
+C:\Users\rkavi\Documents\MCUXpressoIDE_25.6.136\workspace\MKE02Z4_blink_cpp\drivers/fsl_clock.h:453:20:CLOCK_SetSimSafeDivs	8	static
+C:\Users\rkavi\Documents\MCUXpressoIDE_25.6.136\workspace\MKE02Z4_blink_cpp\drivers/fsl_clock.h:540:20:CLOCK_SetInternalRefClkConfig	16	static
+C:\Users\rkavi\Documents\MCUXpressoIDE_25.6.136\workspace\MKE02Z4_blink_cpp\drivers/fsl_clock.h:618:20:CLOCK_SetXtal0Freq	16	static
+../board/clock_config.c:54:6:BOARD_InitBootClocks	8	static
+../board/clock_config.c:115:6:BOARD_BootClockRUN	8	static

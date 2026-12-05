@@ -1,0 +1,7 @@
+../board/pin_mux.c:103:6:BOARD_InitBootPins	8	static
+../board/pin_mux.c:125:6:BOARD_InitPins	8	static
+../board/pin_mux.c:148:6:BOARD_InitLEDsPins	24	static
+../board/pin_mux.c:191:6:BOARD_InitTOUCHPins	16	static
+../board/pin_mux.c:227:6:BOARD_InitDEBUG_UARTPins	8	static
+../board/pin_mux.c:251:6:BOARD_InitACCELPins	8	static
+../board/pin_mux.c:275:6:BOARD_InitOSCPins	8	static

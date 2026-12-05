@@ -1,0 +1,14 @@
+../drivers/fsl_gpio.c:79:6:GPIO_PinInit	32	static
+../drivers/fsl_gpio.c:113:6:GPIO_PinWrite	32	static
+../drivers/fsl_gpio.c:139:6:GPIO_PortSet	32	static
+../drivers/fsl_gpio.c:158:6:GPIO_PortClear	32	static
+../drivers/fsl_gpio.c:177:6:GPIO_PortToggle	32	static
+../drivers/fsl_gpio.c:199:10:GPIO_PinRead	32	static
+../drivers/fsl_gpio.c:227:13:FGPIO_EnableClock	16	static
+../drivers/fsl_gpio.c:240:6:FGPIO_PortInit	16	static
+../drivers/fsl_gpio.c:275:6:FGPIO_PinInit	32	static
+../drivers/fsl_gpio.c:309:6:FGPIO_PinWrite	32	static
+../drivers/fsl_gpio.c:335:6:FGPIO_PortSet	32	static
+../drivers/fsl_gpio.c:354:6:FGPIO_PortClear	32	static
+../drivers/fsl_gpio.c:373:6:FGPIO_PortToggle	32	static
+../drivers/fsl_gpio.c:395:10:FGPIO_PinRead	32	static
